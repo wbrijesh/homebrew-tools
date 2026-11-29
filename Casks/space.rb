@@ -2,8 +2,8 @@
 # Updated by `just publish` in that repo (from packaging/homebrew/space.rb), which sets the
 # version and the zip's sha256.
 cask "space" do
-  version "0.1.6"
-  sha256 "95163e6717ed4b7bb121fbd149ae72e14eb3974702220ffb14938e69d40282e8"
+  version "0.1.7"
+  sha256 "99eaf31ca9b63dc1e41ff4943e8fc913b4d2bbca18e568323465f3ed2d8c2138"
 
   url "https://github.com/wbrijesh/space/releases/download/v#{version}/Space-#{version}-arm64.zip"
   name "Space"
